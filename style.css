@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #062c30, #0a4f53);
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.brand {
+  color: gold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: gold;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: white;
+}
+
+/* HERO SPLIT */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 90vh;
+  padding: 40px;
+}
+
+.hero-left {
+  max-width: 500px;
+}
+
+.hero-left h1 {
+  font-size: 48px;
+  color: gold;
+}
+
+.hero-left h3 {
+  margin: 15px 0;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: gold;
+  color: #062c30;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-img {
+  width: 300px;
+  border-radius: 20px;
+  border: 4px solid gold;
+}
+
+/* SKILL HORIZONTAL */
+.skills {
+  padding: 60px 100px;
+}
+
+.skills h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: gold;
+}
+
+.skill-item {
+  margin-bottom: 25px;
+}
+
+.progress {
+  background: #0a4f53;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  padding: 10px;
+  text-align: right;
+  font-weight: bold;
+  color: black;
+}
+
+.html {
+  width: 90%;
+  background: gold;
+}
+.css {
+  width: 85%;
+  background: #f7c873;
+}
+.cpp {
+  width: 80%;
+  background: #ffd700;
+}
+.js {
+  width: 70%;
+  background: #e6b800;
+}
+
+/* BIODATA */
+.biodata-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 80px;
+}
+
+.profile-card {
+  background: #0a4f53;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 250px;
+}
+
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 4px solid gold;
+}
+
+.table-card {
+  background: #0a4f53;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px 20px;
+  border-bottom: 1px solid gold;
+}
+
+th {
+  color: gold;
+  text-align: left;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #041f21;
+  margin-top: 50px;
+}
